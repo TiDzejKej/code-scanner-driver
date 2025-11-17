@@ -9,6 +9,8 @@ readme = "README.md"
 keywords = ["scanner", "barcode", "gtin", "keyboard", "input"]
 categories = ["hardware-support", "encoding"]
 documentation = "https://docs.rs/code-scanner-driver"
+repository = "https://github.com/TiDzejKej/code-scanner-driver"
+homepage = "https://github.com/TiDzejKej/code-scanner-driver"
 
 [dependencies]
 rdev = "0.5"
